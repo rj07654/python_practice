@@ -7,3 +7,14 @@ print(x>y or y>z and not (x==10))
 
 # output
 # false
+
+# Q2) What will be the output of the following code?
+
+a = 5
+b = 10
+c = 15
+print(a<b and b<c or a>c)
+
+# OUTPUT:
+# True
+
